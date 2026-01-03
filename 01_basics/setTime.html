@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Hello Dheeraj Saini  </h1>
+    <button id="start">Start</button>
+    <button id="stop"> Stop</button>
+</body>
+<script>
+// const sayDate = function(str){
+//     console.log(str, Date.now());
+// }
+// let intervalId;
+// document.getElementById("start").onclick=function(){
+//    if(!intervalId){
+
+//     intervalId = setInterval(sayDate, 1000, "hii")
+// } 
+// };
+
+// document.getElementById("stop").onclick=function(){
+//     clearInterval(intervalId);
+//     intervalId = null
+// }
+
+
+
+// const sayDate = function(str){
+//    console.log(str, Date.now())
+// }
+
+// let intervalId;
+// document.getElementById("start").addEventListener("click", ()=>{
+//     if(!intervalId){
+//         intervalId = setInterval(sayDate, 1000, "hii")
+
+//     }
+// })
+
+// document.getElementById("stop").addEventListener("click", ()=>{
+//     clearInterval(intervalId)
+//     // intervalId = null
+// })
+
+// setTimeout(function(){
+//     console.log("dheeraj")
+// },2000)
+
+
+
+
+const changeText = function(){
+     document.querySelector('h1').innerHTML = "Best JS series in the world"
+}
+let changeMe;
+document.getElementById('start').addEventListener('click', ()=>{
+     changeMe = setTimeout(changeText,3000)
+    console.log("text will change after three second")
+})
+const stopchange=function(){
+    document.querySelector('h1').innerHTML="change stopped"
+}
+
+document.getElementById('stop').addEventListener('click', ()=>{
+   setTimeout(stopchange,0)
+    clearInterval(changeMe)
+    console.log("Stopped")
+})
+
+</script>
+</html>
